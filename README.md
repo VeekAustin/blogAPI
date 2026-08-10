@@ -1,6 +1,7 @@
 # Blog API
 
-A RESTful backend for a blog platform, built with Node.js, Express, TypeScript, and MongoDB. Supports user authentication (JWT) and full CRUD for blog posts, with ownership-based access control.
+A RESTful backend for a blog platform, built as a hands-on project to practice authentication, authorization, and clean API architecture with Node.js and TypeScript. It handles user registration and login with encrypted passwords and JWT-based sessions, and enforces ownership rules so users can only modify their own posts.
+
 
 ## Features
 
